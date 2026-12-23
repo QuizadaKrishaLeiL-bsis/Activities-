@@ -1,0 +1,30 @@
+#38QUIZADA_ACTIVITYNO.MTOO2.py 
+#QUIZADA, KRISHA LEI L.
+#BSIS 1A
+
+print("====================================") 
+print("            STUDENT PROFILE              ")
+print("====================================")
+Fullname = input ("Enter Your Full name: ")
+age = input ("Enter Your Age: ")
+course = input ("Enter Your Course: ")
+yl = input ("Enter Your Year Level: ")
+section = input ("Enter Your Section: ")
+studid = input ("Enter Your Student Id:")
+address = input ("Enter Your Address: ")
+campus = input ("Enter Your Campus: ")
+gwa = input ("Enter your GWA: ")
+
+
+print("======================================")
+print("            STUDENT PROFILE               ") 
+print("=======================================")
+print("FULLNAME: ", fullname)
+print("AGE: ", age)
+print("COURSE: ", course)
+print("YEAR LEVEL: ",  yl)
+print("SECTION:", section)
+print("STUDENT ID: ", studid)
+print("CAMPUS: ", campus)
+print("GMA: ", gwa)
+print("========================================")
